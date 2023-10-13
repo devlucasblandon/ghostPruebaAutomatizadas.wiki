@@ -1,2 +1,2 @@
 #### Modelo Entidad Relación Ghost 
-* modelo
+* [Modelo E-R](Modelo-Entidad-Relación)
