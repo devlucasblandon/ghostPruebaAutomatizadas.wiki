@@ -1,1 +1,2 @@
-Pruebas
+#### Modelo Entidad Relación Ghost 
+* modelo
