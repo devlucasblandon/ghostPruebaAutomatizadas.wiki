@@ -1,4 +1,4 @@
-#### Modelo Entidad Relación Ghost 
+#### Modelo de dominio 
 * [Modelo E-R](Modelo-Entidad-Relación)
 * [Respaldo DLL](Respaldo-DLL)
 * [Estructura de directorios](Estructura-de-directorios)
