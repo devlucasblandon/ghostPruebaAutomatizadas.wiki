@@ -1,5 +1,5 @@
 #### Listado de funcionalidades 
-* [Listado de funcionalidades] (Listado-de-funcionalidades-identificadas)
+* [Listado de funcionalidades](Listado-de-funcionalidades-identificadas)
 #### Modelo de dominio 
 * [Modelo E-R](Modelo-Entidad-Relación)
 * [Respaldo DLL](Respaldo-DLL)
