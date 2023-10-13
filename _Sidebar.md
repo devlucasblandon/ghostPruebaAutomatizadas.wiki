@@ -1,5 +1,5 @@
 #### Inventario de pruebas
-*[Inventario de pruebas](Inventario-de-pruebas)
+* [Inventario de pruebas](Inventario-de-pruebas)
 #### Listado de funcionalidades 
 * [Listado de funcionalidades](Listado-de-funcionalidades-identificadas)
 #### Modelo de dominio 
