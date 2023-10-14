@@ -3,6 +3,7 @@
 #### Listado de funcionalidades 
 * [Listado de funcionalidades](Listado-de-funcionalidades-identificadas)
 #### Modelo de dominio 
+* [Modelo Mapa del Sitio](Modelo-Mapa-del-sitio)
 * [Modelo E-R](Modelo-Entidad-Relación)
 * [Respaldo DLL](Respaldo-DLL)
 * [Estructura de directorios](Estructura-de-directorios)
