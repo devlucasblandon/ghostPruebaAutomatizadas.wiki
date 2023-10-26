@@ -8,8 +8,10 @@
 * [Respaldo DLL](Respaldo-DLL)
 * [Estructura de directorios](Estructura-de-directorios)
 * [API Clients](API)
+* [Modelo GUI](Modelo-GUI)
 #### Informe De Pruebas 
 * [Informe de pruebas](Informe-de-De-Pruebas)
+
 
 
 
