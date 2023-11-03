@@ -11,6 +11,7 @@
 * [Modelo GUI](Modelo-GUI)
 #### Informe De Pruebas 
 * [Informe de pruebas](Informe-de-De-Pruebas)
+* [Resultados Monkey-Cypress y RIPuppet](Resultados-Monkey-–-Cypress-y-RIPuppet)
 
 
 
